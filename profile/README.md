@@ -35,7 +35,7 @@ Maintains the quality bar across all repositories. Reviews application code, enf
 
 - 💬 [Community Discussions](https://github.com/microsoft-student-community-qcu/msc-qcu-discussions)
 - 📁 [All Repositories](https://github.com/orgs/microsoft-student-community-qcu/repositories)
-- 📧 Partnerships: **msc.collaborate@qcu.edu.ph**
+- 📧 Partnerships: **msc-qcu@outlook.com**
 
 ---
 
